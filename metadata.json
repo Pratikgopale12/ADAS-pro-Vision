@@ -1,0 +1,8 @@
+{
+  "name": "ADAS Vision Pro",
+  "description": "An intelligent Advanced Driver Assistance System (ADAS) that uses real-time computer vision to detect hazards, analyze road conditions, and provide instant driving safety recommendations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
